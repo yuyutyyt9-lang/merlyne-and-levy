@@ -60,7 +60,7 @@ button{background:#25D366;color:white;padding:12px 18px;border:none;border-radiu
 {% if reply %}
 <div class="ai"><b>Merlyne & Levy AI:</b><br><br>{{ reply }}</div>
 {% endif %}
-<p style="text-align:center;margin-top:20px"><b>Weekly: Ksh 130 | Monthly: Ksh 450</b><br>M-PESA: 0700 000 000<br>Follow on TikTok @MerlyneAndLevy</p>
+<p style="text-align:center;margin-top:20px"><b>Weekly: Ksh 130 | Monthly: Ksh 450</b><br>M-PESA: 0701 417 939<br>Follow on TikTok @MerlyneAndLevy</p>
 </div></body></html>
 """
 
